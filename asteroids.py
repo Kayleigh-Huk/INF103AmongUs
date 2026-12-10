@@ -1,7 +1,7 @@
 import math
 
 def update_position(pos, vel, dt):
-    return pos
+    pass
 
 def check_collision(click_pos, asteroid_pos, asteroid_radius):
     pass
